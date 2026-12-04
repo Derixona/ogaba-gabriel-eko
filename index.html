@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ogaba Gabriel Eko’Owiocho is a backend developer and cybersecurity enthusiast building reliable backend systems and exploring modern digital infrastructure security."
+    />
+    <meta name="theme-color" content="#f7faff" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ogaba Gabriel Eko’Owiocho | Backend Developer" />
+    <meta
+      property="og:description"
+      content="I build reliable backend systems and explore the security of modern digital infrastructure."
+    />
+    <meta property="og:image" content="images/IMG_6454.jpg" />
+    <title>Ogaba Gabriel Eko’Owiocho | Backend Developer</title>
+
+    <!-- DM Sans is used for clear, compact typography throughout the site. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b57e3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='27' font-weight='700' fill='white'%3EOG%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      document.documentElement.classList.add("js");
+      // Prevent a flash of the wrong theme when a visitor has saved a preference.
+      (() => {
+        try {
+          const savedTheme = localStorage.getItem("og-theme");
+          if (savedTheme === "light" || savedTheme === "dark") {
+            document.documentElement.dataset.theme = savedTheme;
+          }
+        } catch (_) {
+          // The site still works when browser storage is unavailable.
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="Ogaba Gabriel home">
+          <span class="brand-mark" aria-hidden="true">OG</span>
+          <span class="brand-name">Ogaba Gabriel</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="primary-navigation"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-links" id="primary-navigation">
+          <li><a class="nav-link is-active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a class="nav-cta" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="3.8"></circle>
+              <path d="M12 1.8v2.1M12 20.1v2.1M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5M1.8 12h2.1m16.2 0h2.1M4.8 19.2l1.5-1.5M17.7 6.3l1.5-1.5"></path>
+            </svg>
+            <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.2 15.2A8.7 8.7 0 0 1 8.8 3.8 8.8 8.8 0 1 0 20.2 15.2Z"></path>
+            </svg>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- HERO -->
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-grid container">
+          <div class="hero-copy" data-reveal="from-left">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Backend engineering · Security</p>
+            <h1 id="hero-title">Ogaba Gabriel<br /><span>Eko’Owiocho</span></h1>
+            <p class="hero-role">Backend Developer &amp;<br class="desktop-break" /> Cybersecurity Enthusiast</p>
+            <p class="hero-description">
+              I build reliable backend systems and explore the security
+              of modern digital infrastructure.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">→</span></a>
+              <a class="button button-outline" href="#contact">Contact me</a>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a href="https://github.com/Derixona" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .9a11.1 11.1 0 0 0-3.5 21.6c.6.1.8-.2.8-.6v-2.1c-3.1.7-3.8-1.3-3.8-1.3-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.1 1.7 1.1 1 .1.7 2.4 3.7 1.8.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.2-5.1-5.5 0-1.2.4-2.1 1.1-2.9-.1-.3-.5-1.4.1-2.9 0 0 .9-.3 3 1.1a10.2 10.2 0 0 1 5.5 0c2.1-1.4 3-1.1 3-1.1.6 1.5.2 2.6.1 2.9.7.8 1.1 1.7 1.1 2.9 0 4.3-2.6 5.2-5.1 5.5.4.3.8 1 .8 2v3c0 .4.2.7.8.6A11.1 11.1 0 0 0 12 .9Z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/gabriel-ogaba-b62568365" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 2H3.6C2.7 2 2 2.7 2 3.6v16.8c0 .9.7 1.6 1.6 1.6h16.8c.9 0 1.6-.7 1.6-1.6V3.6c0-.9-.7-1.6-1.6-1.6ZM7.9 18.8H4.8V9h3.1v9.8ZM6.4 7.7a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 0 1 0 3.6Zm13 11.1h-3.1V14c0-1.1 0-2.4-1.5-2.4s-1.8 1.2-1.8 2.3v4.9H10V9h3v1.3c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.6v5.5Z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:gogaba70@gmail.com" aria-label="Send Ogaba an email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4.5h18a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 18V6A1.5 1.5 0 0 1 3 4.5Zm9 8.1L3.6 6.8v11.7h16.8V6.8L12 12.6Zm7.1-6.1H4l8 5.9 8.1-5.9Z"/></svg>
+                <span>Email</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-reveal="from-right">
+            <div class="hero-shape hero-shape-back" aria-hidden="true"></div>
+            <div class="hero-shape hero-shape-front" aria-hidden="true"></div>
+            <div class="dot-field" aria-hidden="true"></div>
+            <span class="visual-mark" aria-hidden="true">{ }</span>
+            <div class="portrait-frame">
+              <img
+                src="images/Modern Portrait with Plant and Blue Glow.png"
+                alt="Portrait of Ogaba Gabriel Eko’Owiocho"
+                width="640"
+                height="760"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="visual-caption"><span class="status-dot"></span> Building · Testing · Learning</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="about-section section-shell" id="about" aria-labelledby="about-title">
+        <div class="about-grid container">
+          <div class="workspace-visual" data-reveal="scale-in" aria-label="Decorative code workspace illustration">
+            <div class="workspace-window">
+              <div class="window-topbar">
+                <span></span><span></span><span></span>
+                <small>~/engineering</small>
+              </div>
+              <div class="workspace-content">
+                <div class="workspace-sidebar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+                <div class="code-lines" aria-hidden="true">
+                  <span class="code-muted">package</span> <span class="code-blue">main</span>
+                  <span class="code-gap"></span>
+                  <span><b>func</b> <em>buildSystem</em>() {</span>
+                  <span class="indent"><b>if</b> reliable {</span>
+                  <span class="indent-more">secureByDesign()</span>
+                  <span class="indent">}</span>
+                  <span>}</span>
+                  <span class="code-gap"></span>
+                  <span class="code-comment">// test. learn. improve.</span>
+                  <span class="code-cursor"></span>
+                </div>
+              </div>
+              <div class="workspace-bottom"><span>● Connected</span><span>UTF-8</span><span>Go</span></div>
+            </div>
+            <div class="workspace-chip"><span class="chip-icon">⌘</span><span>Curious by design.</span></div>
+          </div>
+
+          <div class="about-copy" data-reveal="from-right">
+            <p class="eyebrow"><span class="eyebrow-line"></span> About me</p>
+            <h2 id="about-title">Building reliable<br />backend systems.</h2>
+            <p>
+              I’m a backend developer focused on building dependable software
+              and understanding the systems behind it.
+            </p>
+            <p>
+              I work with Go, Python, PostgreSQL and REST APIs, alongside Linux
+              and networking. I also practise security fundamentals through
+              hands-on penetration-testing labs.
+            </p>
+            <p>
+              I’m interested in how services are designed, how vulnerabilities
+              appear, and how careful engineering makes systems safer.
+            </p>
+            <a class="text-link" href="#skills">Explore my toolkit <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="about-focus" data-reveal="from-right">
+            <div class="focus-item">
+              <span class="focus-icon" aria-hidden="true">&lt;/&gt;</span>
+              <div><strong>Backend development</strong><span>Go · Python</span></div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-icon shield-icon" aria-hidden="true">◇</span>
+              <div><strong>Security practice</strong><span>Testing · Linux</span></div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-icon database-icon" aria-hidden="true">▤</span>
+              <div><strong>Data &amp; APIs</strong><span>PostgreSQL · REST</span></div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-icon network-icon" aria-hidden="true">⌘</span>
+              <div><strong>Infrastructure</strong><span>Networking · Linux</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="projects-section section-shell" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-heading-row" data-reveal="from-left">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-line"></span> Selected work</p>
+              <h2 id="projects-title">Work in progress.<br /><span>Built through practice.</span></h2>
+              <p class="section-intro">A look at the backend and security work I’m exploring.</p>
+            </div>
+            <a class="button button-outline view-all" href="https://github.com/Derixona" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card project-card-wide" data-reveal="from-left">
+              <div class="project-art project-art-backend" aria-hidden="true">
+                <div class="api-window">
+                  <div class="api-window-top"><span></span><span></span><span></span><b>api / routes</b></div>
+                  <div class="api-body">
+                    <span class="method">GET</span><span>/api/v1/resources</span>
+                    <span class="response-code">200 OK</span>
+                    <div class="api-rule"></div>
+                    <i></i><i></i><i class="short"></i>
+                  </div>
+                </div>
+                <span class="art-orbit orbit-one"></span><span class="art-orbit orbit-two"></span>
+              </div>
+              <div class="project-card-body">
+                <div class="project-meta"><span>Backend development</span><span>01 / 02</span></div>
+                <h3>Go backend projects</h3>
+                <p>Experiments in server-side development, REST API design and working with PostgreSQL.</p>
+                <div class="tech-stack"><span>Go</span><span>REST APIs</span><span>PostgreSQL</span></div>
+                <a class="project-link" href="https://github.com/Derixona" target="_blank" rel="noopener noreferrer">Explore GitHub repositories <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+
+            <article class="project-card" data-reveal="from-right">
+              <div class="project-art project-art-security" aria-hidden="true">
+                <div class="security-ring ring-one"></div><div class="security-ring ring-two"></div>
+                <div class="security-shield"><span>✓</span></div>
+                <div class="security-label">LAB / 02</div>
+              </div>
+              <div class="project-card-body">
+                <div class="project-meta"><span>Security practice</span><span>02 / 02</span></div>
+                <h3>Penetration testing labs</h3>
+                <p>Hands-on practice with Linux, networking, enumeration and vulnerability assessment.</p>
+                <div class="tech-stack"><span>Linux</span><span>Networking</span><span>TryHackMe</span><span>OverTheWire</span></div>
+                <a class="project-link" href="https://tryhackme.com/" target="_blank" rel="noopener noreferrer">Explore TryHackMe <span aria-hidden="true">↗</span></a>
+              </div>
+            </article>
+          </div>
+          <!--<p class="projects-note">Project-specific links and case studies can replace these profile/platform links as they’re published.</p>-->
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="skills-section section-shell" id="skills" aria-labelledby="skills-title">
+        <div class="skills-grid container">
+          <div class="skills-copy" data-reveal="from-left">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Tools &amp; technologies</p>
+            <h2 id="skills-title">The tools I<br />work with.</h2>
+            <p>A practical toolkit for building, connecting and testing modern systems.</p>
+          </div>
+          <div class="skill-list" data-reveal="scale-in">
+            <div class="skill-item"><span class="skill-symbol go-symbol">Go</span><span>Go</span></div>
+            <div class="skill-item"><span class="skill-symbol python-symbol">Py</span><span>Python</span></div>
+            <div class="skill-item"><span class="skill-symbol postgres-symbol">PG</span><span>PostgreSQL</span></div>
+            <div class="skill-item"><span class="skill-symbol api-symbol">API</span><span>REST APIs</span></div>
+            <div class="skill-item"><span class="skill-symbol linux-symbol">⌁</span><span>Linux</span></div>
+            <div class="skill-item"><span class="skill-symbol network-symbol">⌘</span><span>Networking</span></div>
+            <div class="skill-item"><span class="skill-symbol security-symbol">◇</span><span>Security testing</span></div>
+            <div class="skill-item"><span class="skill-symbol git-symbol">↗</span><span>Git &amp; GitHub</span></div>
+            <div class="skill-item"><span class="skill-symbol html-symbol">HTML</span><span>HTML5</span></div>
+            <div class="skill-item"><span class="skill-symbol css-symbol">CSS</span><span>CSS3</span></div>
+            <div class="skill-item"><span class="skill-symbol js-symbol">JS</span><span>Java Script</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-panel container" data-reveal="scale-in">
+          <div class="contact-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> Get in touch</p>
+            <h2 id="contact-title">Let’s work<br />together.</h2>
+            <p>Have a project, an opportunity or a technical question? Send me a message.</p>
+            <a class="button button-primary" href="mailto:gogaba70@gmail.com">Send an email <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="contact-details">
+            <a href="mailto:gogaba70@gmail.com" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <span><small>Email</small><strong>gogaba70@gmail.com</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://github.com/Derixona" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <span class="contact-icon" aria-hidden="true">⌘</span>
+              <span><small>GitHub</small><strong>github.com/Derixona</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/gabriel-ogaba-b62568365" target="_blank" rel="noopener noreferrer" class="contact-row">
+              <span class="contact-icon linkedin-letter" aria-hidden="true">in</span>
+              <span><small>LinkedIn</small><strong>gabriel-ogaba</strong></span>
+              <span class="contact-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div class="contact-decoration" aria-hidden="true"><span>Build.</span><span>Secure.</span><span>Improve.</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner container">
+        <a class="brand footer-brand" href="#home" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true">OG</span>
+          <span class="brand-name">Ogaba Gabriel</span>
+        </a>
+        <p>© <span id="current-year">2026</span> Ogaba Gabriel Eko’Owiocho. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="https://github.com/Derixona" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/in/gabriel-ogaba-b62568365" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+          <a href="mailto:gogaba70@gmail.com" aria-label="Email">✉</a>
+          <a class="back-to-top" href="#home" aria-label="Back to top">↑</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
